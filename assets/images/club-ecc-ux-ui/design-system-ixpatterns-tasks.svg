@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 318" width="660" height="318" role="img">
+  <title>ixpatterns.com의 과업 분류</title>
+  <style>
+    text { font-family: "Pretendard Variable", Pretendard, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; }
+    .h   { font-size: 14px; fill: #222; font-weight: 600; }
+    .ha  { font-size: 14px; fill: #2b5797; font-weight: 700; }
+    .t   { font-size: 13px; fill: #3a3a3a; }
+    .ta  { font-size: 13px; fill: #2b5797; font-weight: 600; }
+    .sm  { font-size: 12px; fill: #8a8a8a; }
+    .en  { font-size: 11px; fill: #8a8a8a; }
+    .box { fill: #ffffff; stroke: #d8d8d8; stroke-width: 1; }
+    .soft{ fill: #f7f7f5; stroke: #d8d8d8; stroke-width: 1; }
+    .bxa { fill: #eef3fb; stroke: #2b5797; stroke-width: 1.5; }
+    .dsh { fill: none; stroke: #b8b8b8; stroke-width: 1; stroke-dasharray: 4 3; }
+    .ln  { stroke: #b8b8b8; stroke-width: 1.2; fill: none; }
+    .lna { stroke: #2b5797; stroke-width: 1.6; fill: none; }
+    .nd  { fill: #2b5797; }
+    .nt  { font-size: 12px; fill: #ffffff; font-weight: 700; }
+  </style>
+  <rect x="0" y="0" width="660" height="318" fill="#ffffff"/>
+  <text class="h" x="20" y="36" text-anchor="start">Interaction Pattern's Library</text>
+  <text class="sm" x="640" y="36" text-anchor="end">과업을 수행하는 상황 9가지</text>
+  <rect class="box" x="20" y="54" width="199" height="64" rx="6"/>
+  <circle class="nd" cx="44" cy="86" r="12"/>
+  <text class="nt" x="44" y="90" text-anchor="middle">1</text>
+  <text class="ta" x="66" y="82" text-anchor="start">데이터 처리</text>
+  <text class="en" x="66" y="100" text-anchor="start">Dealing With Data</text>
+  <rect class="box" x="233" y="54" width="199" height="64" rx="6"/>
+  <circle class="nd" cx="257" cy="86" r="12"/>
+  <text class="nt" x="257" y="90" text-anchor="middle">2</text>
+  <text class="ta" x="279" y="82" text-anchor="start">입력 방식</text>
+  <text class="en" x="279" y="100" text-anchor="start">Getting Input</text>
+  <rect class="box" x="446" y="54" width="199" height="64" rx="6"/>
+  <circle class="nd" cx="470" cy="86" r="12"/>
+  <text class="nt" x="470" y="90" text-anchor="middle">3</text>
+  <text class="ta" x="492" y="82" text-anchor="start">탐색</text>
+  <text class="en" x="492" y="100" text-anchor="start">Navigation</text>
+  <rect class="box" x="20" y="132" width="199" height="64" rx="6"/>
+  <circle class="nd" cx="44" cy="164" r="12"/>
+  <text class="nt" x="44" y="168" text-anchor="middle">4</text>
+  <text class="ta" x="66" y="160" text-anchor="start">조작</text>
+  <text class="en" x="66" y="178" text-anchor="start">Manipulation</text>
+  <rect class="box" x="233" y="132" width="199" height="64" rx="6"/>
+  <circle class="nd" cx="257" cy="164" r="12"/>
+  <text class="nt" x="257" y="168" text-anchor="middle">5</text>
+  <text class="ta" x="279" y="160" text-anchor="start">알림</text>
+  <text class="en" x="279" y="178" text-anchor="start">Notification</text>
+  <rect class="box" x="446" y="132" width="199" height="64" rx="6"/>
+  <circle class="nd" cx="470" cy="164" r="12"/>
+  <text class="nt" x="470" y="168" text-anchor="middle">6</text>
+  <text class="ta" x="492" y="160" text-anchor="start">화면 움직임</text>
+  <text class="en" x="492" y="178" text-anchor="start">Screen Interaction</text>
+  <rect class="box" x="20" y="210" width="199" height="64" rx="6"/>
+  <circle class="nd" cx="44" cy="242" r="12"/>
+  <text class="nt" x="44" y="246" text-anchor="middle">7</text>
+  <text class="ta" x="66" y="238" text-anchor="start">생체 기반</text>
+  <text class="en" x="66" y="256" text-anchor="start">Voice &amp; Bio Interaction</text>
+  <rect class="box" x="233" y="210" width="199" height="64" rx="6"/>
+  <circle class="nd" cx="257" cy="242" r="12"/>
+  <text class="nt" x="257" y="246" text-anchor="middle">8</text>
+  <text class="ta" x="279" y="238" text-anchor="start">혼합현실(MR)</text>
+  <text class="en" x="279" y="256" text-anchor="start">Mixed Reality</text>
+  <rect class="box" x="446" y="210" width="199" height="64" rx="6"/>
+  <circle class="nd" cx="470" cy="242" r="12"/>
+  <text class="nt" x="470" y="246" text-anchor="middle">9</text>
+  <text class="ta" x="492" y="238" text-anchor="start">맥락 인지</text>
+  <text class="en" x="492" y="256" text-anchor="start">Context Recognition</text>
+  <text class="sm" x="20" y="302" text-anchor="start">교재 그림에 나온 순서대로 번호를 붙였다. 한글 이름은 교재 본문의 표기다.</text>
+</svg>

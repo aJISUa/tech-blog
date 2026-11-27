@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 300" width="660" height="300" role="img">
+  <title>디자인 시스템의 관계</title>
+  <style>
+    text { font-family: "Pretendard Variable", Pretendard, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; }
+    .h   { font-size: 14px; fill: #222; font-weight: 600; }
+    .ha  { font-size: 14px; fill: #2b5797; font-weight: 700; }
+    .t   { font-size: 13px; fill: #3a3a3a; }
+    .ta  { font-size: 13px; fill: #2b5797; font-weight: 600; }
+    .sm  { font-size: 12px; fill: #8a8a8a; }
+    .en  { font-size: 11px; fill: #8a8a8a; }
+    .box { fill: #ffffff; stroke: #d8d8d8; stroke-width: 1; }
+    .soft{ fill: #f7f7f5; stroke: #d8d8d8; stroke-width: 1; }
+    .bxa { fill: #eef3fb; stroke: #2b5797; stroke-width: 1.5; }
+    .dsh { fill: none; stroke: #b8b8b8; stroke-width: 1; stroke-dasharray: 4 3; }
+    .ln  { stroke: #b8b8b8; stroke-width: 1.2; fill: none; }
+    .lna { stroke: #2b5797; stroke-width: 1.6; fill: none; }
+    .nd  { fill: #2b5797; }
+    .nt  { font-size: 12px; fill: #ffffff; font-weight: 700; }
+  </style>
+  <rect x="0" y="0" width="660" height="300" fill="#ffffff"/>
+  <rect class="soft" x="20" y="106" width="96" height="68" rx="6"/>
+  <text class="h" x="68" y="136" text-anchor="middle">제품 서비스</text>
+  <text class="h" x="68" y="156" text-anchor="middle">시스템</text>
+  <rect class="bxa" x="156" y="30" width="170" height="220" rx="6"/>
+  <text class="ha" x="241" y="62" text-anchor="middle">디자인 시스템</text>
+  <text class="t" x="241" y="104" text-anchor="middle">정보 구조</text>
+  <text class="t" x="241" y="134" text-anchor="middle">디자인 요소 유형</text>
+  <text class="t" x="241" y="164" text-anchor="middle">모션, 접근성</text>
+  <text class="t" x="241" y="194" text-anchor="middle">콘텐츠 원칙</text>
+  <rect class="box" x="366" y="30" width="274" height="86" rx="6"/>
+  <text class="h" x="503" y="58" text-anchor="middle">스타일 가이드</text>
+  <text class="t" x="503" y="82" text-anchor="middle">색상, 아이콘, 그리드, 레이아웃,</text>
+  <text class="t" x="503" y="101" text-anchor="middle">타이포그래피, 자간, 행간 등</text>
+  <rect class="box" x="366" y="164" width="274" height="86" rx="6"/>
+  <text class="h" x="503" y="192" text-anchor="middle">컴포넌트 라이브러리</text>
+  <text class="t" x="503" y="216" text-anchor="middle">아이템, 리스트, 버튼, 이미지, 아티클,</text>
+  <text class="t" x="503" y="235" text-anchor="middle">텍스트, 내비게이션, 갤러리 등</text>
+  <path class="ln" d="M366 73 L326 73"/>
+  <path class="ln" d="M332 68 L326 73 L332 78"/>
+  <path class="ln" d="M366 207 L326 207"/>
+  <path class="ln" d="M332 202 L326 207 L332 212"/>
+  <path class="ln" d="M503 116 L503 164"/>
+  <path class="ln" d="M498 158 L503 164 L508 158"/>
+  <path class="lna" d="M156 140 L116 140"/>
+  <path class="lna" d="M122 135 L116 140 L122 145"/>
+  <text class="sm" x="20" y="284" text-anchor="start">교재 그림의 오른쪽 메모: 스타일 가이드 / 컴포넌트 가이드 = 컴포넌트 라이브러리 = 디자인 패턴</text>
+</svg>
