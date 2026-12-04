@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 400" width="700" height="400" role="img">
+  <title>디자인 분야별 프로토타이핑 작업의 비교</title>
+  <style>
+    text { font-family: "Pretendard Variable", Pretendard, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; }
+    .h   { font-size: 14px; fill: #222; font-weight: 600; }
+    .ha  { font-size: 14px; fill: #2b5797; font-weight: 700; }
+    .t   { font-size: 13px; fill: #3a3a3a; }
+    .ta  { font-size: 13px; fill: #2b5797; font-weight: 600; }
+    .sm  { font-size: 12px; fill: #8a8a8a; }
+    .en  { font-size: 11px; fill: #8a8a8a; }
+    .box { fill: #ffffff; stroke: #d8d8d8; stroke-width: 1; }
+    .soft{ fill: #f7f7f5; stroke: #d8d8d8; stroke-width: 1; }
+    .bxa { fill: #eef3fb; stroke: #2b5797; stroke-width: 1.5; }
+    .dsh { fill: none; stroke: #b8b8b8; stroke-width: 1; stroke-dasharray: 4 3; }
+    .ln  { stroke: #b8b8b8; stroke-width: 1.2; fill: none; }
+    .ax  { stroke: #8a8a8a; stroke-width: 1.2; fill: none; }
+    .ink { stroke: #222; stroke-width: 1.8; fill: none; }
+    .lna { stroke: #2b5797; stroke-width: 1.8; fill: none; }
+    .nd  { fill: #2b5797; }
+  </style>
+  <rect x="0" y="0" width="700" height="400" fill="#ffffff"/>
+  <path class="ax" d="M100 208 L604 208"/>
+  <path class="ax" d="M107 204 L100 208 L107 212"/>
+  <path class="ax" d="M597 204 L604 208 L597 212"/>
+  <path class="ax" d="M352 44 L352 348"/>
+  <path class="ax" d="M348 51 L352 44 L356 51"/>
+  <path class="ax" d="M348 341 L352 348 L356 341"/>
+  <text class="sm" x="92" y="212" text-anchor="end">구현이 쉬움</text>
+  <text class="sm" x="612" y="212">구현이 어려움</text>
+  <text class="sm" x="352" y="34" text-anchor="middle">사회적 상호작용</text>
+  <text class="sm" x="352" y="366" text-anchor="middle">인지적 상호작용</text>
+  <rect class="soft" x="90" y="222" width="130" height="56" rx="5"/>
+  <text class="h" x="145" y="246" text-anchor="middle">피지컬 컴퓨팅</text>
+  <text class="h" x="145" y="264" text-anchor="middle">(Arduino)</text>
+  <rect class="box" x="204" y="176" width="136" height="116" rx="5"/>
+  <text class="h" x="272.0" y="200" text-anchor="middle">시각 정보 디자인</text>
+  <text class="h" x="272.0" y="218" text-anchor="middle">(Web, App)</text>
+  <text class="sm" x="272.0" y="240" text-anchor="middle">페이퍼 프로토타이핑</text>
+  <text class="sm" x="272.0" y="257" text-anchor="middle">UI 프로토타이핑</text>
+  <rect class="box" x="346" y="130" width="124" height="102" rx="5"/>
+  <text class="h" x="408.0" y="154" text-anchor="middle">HW 제품 디자인</text>
+  <text class="sm" x="408.0" y="176" text-anchor="middle">스터디 목업</text>
+  <text class="sm" x="408.0" y="193" text-anchor="middle">3D모델링/렌더링</text>
+  <rect class="box" x="476" y="98" width="124" height="122" rx="5"/>
+  <text class="h" x="538.0" y="122" text-anchor="middle">공간 디자인</text>
+  <text class="sm" x="538.0" y="144" text-anchor="middle">건축/인테리어 모형</text>
+  <text class="sm" x="538.0" y="161" text-anchor="middle">3D모델링, VR공간,</text>
+  <text class="sm" x="538.0" y="178" text-anchor="middle">메타버스</text>
+  <text class="sm" x="40" y="390">오른쪽 위로 갈수록 구현이 어렵고 사용자 간의 사회적 상호작용이 커진다.</text>
+</svg>

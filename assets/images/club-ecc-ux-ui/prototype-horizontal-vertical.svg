@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 310" width="660" height="310" role="img">
+  <title>수평 프로토타입과 수직 프로토타입</title>
+  <style>
+    text { font-family: "Pretendard Variable", Pretendard, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; }
+    .h   { font-size: 14px; fill: #222; font-weight: 600; }
+    .ha  { font-size: 14px; fill: #2b5797; font-weight: 700; }
+    .t   { font-size: 13px; fill: #3a3a3a; }
+    .ta  { font-size: 13px; fill: #2b5797; font-weight: 600; }
+    .sm  { font-size: 12px; fill: #8a8a8a; }
+    .en  { font-size: 11px; fill: #8a8a8a; }
+    .box { fill: #ffffff; stroke: #d8d8d8; stroke-width: 1; }
+    .soft{ fill: #f7f7f5; stroke: #d8d8d8; stroke-width: 1; }
+    .bxa { fill: #eef3fb; stroke: #2b5797; stroke-width: 1.5; }
+    .dsh { fill: none; stroke: #b8b8b8; stroke-width: 1; stroke-dasharray: 4 3; }
+    .ln  { stroke: #b8b8b8; stroke-width: 1.2; fill: none; }
+    .ax  { stroke: #8a8a8a; stroke-width: 1.2; fill: none; }
+    .ink { stroke: #222; stroke-width: 1.8; fill: none; }
+    .lna { stroke: #2b5797; stroke-width: 1.8; fill: none; }
+    .nd  { fill: #2b5797; }
+  </style>
+  <rect x="0" y="0" width="660" height="310" fill="#ffffff"/>
+  <text class="sm" x="70" y="38">기능의 폭</text>
+  <path class="ax" d="M132 34 L340 34"/>
+  <path class="ax" d="M333 30 L340 34 L333 38"/>
+  <text class="sm" x="54" y="72" text-anchor="end">완성도</text>
+  <path class="ax" d="M36 84 L36 260"/>
+  <path class="ax" d="M32 253 L36 260 L40 253"/>
+  <rect class="box" x="70" y="60" width="270" height="200" rx="4"/>
+  <rect class="bxa" x="70" y="60" width="270" height="56"/>
+  <rect class="bxa" x="100" y="60" width="50" height="200"/>
+  <text class="ha" x="246" y="86" text-anchor="middle">수평 프로토타입</text>
+  <text class="en" x="246" y="103" text-anchor="middle">Horizontal Prototype</text>
+  <text class="ha" x="162" y="186">수직 프로토타입</text>
+  <text class="en" x="162" y="203">Vertical Prototype</text>
+  <rect class="box" x="380" y="60" width="250" height="200" rx="4"/>
+  <path class="bxa" d="M380 60 L380 116 L421.7 116 L421.7 230 L463.3 230 L463.3 156 L505 156 L505 156 L546.7 156 L546.7 190 L588.3 190 L588.3 100 L630 100 L630 60 Z"/>
+  <text class="h" x="505.0" y="42" text-anchor="middle">실제로 개발되는 프로토타입</text>
+  <text class="sm" x="24" y="296">수평은 여러 기능을 얕게, 수직은 한 기능을 깊게 만든다. 실제 프로토타입은 기능마다 완성도가 들쭉날쭉하다.</text>
+</svg>
